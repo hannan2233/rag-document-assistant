@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ChromaDB indexes and caches
+.chroma/
+.chroma-eval/
+.chroma-test/
+
+# Hugging Face model cache (downloaded on first run)
+# (kept out of git; the app re-downloads the ~90 MB embedding model)
+.hf_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
